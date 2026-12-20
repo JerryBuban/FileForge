@@ -157,34 +157,3 @@ convertBtn.addEventListener("click", async () => {
         convertBtn.disabled = false;
     }
 });
-
-    if (!selectedFile) {
-        status.textContent = "Please select a file first.";
-        return;
-    }
-
-    const from = inputFormat.value;
-    const to = outputFormat.value;
-
-    if (!to) {
-        status.textContent = "Please select an output format.";
-        return;
-    }
-
-    if (!from) {
-        status.textContent = "Please select the input format.";
-        return;
-    }
-
-    if (from === to) {
-        status.textContent = "Choose a different output format.";
-        return;
-    }
-
-    status.textContent =
-        "Conversion engine is not connected yet.";
-
-    console.log("Selected file:", selectedFile.name);
-    console.log("Convert from:", from);
-    console.log("Convert to:", to);
-});
