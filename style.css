@@ -1,1 +1,179 @@
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: #f1f5f9;
+    min-height: 100vh;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+    background: #111c30;
+    border-bottom: 1px solid #263449;
+}
+
+.header h2 {
+    color: #60a5fa;
+    font-size: 22px;
+}
+
+.offline-status {
+    color: #4ade80;
+    font-size: 12px;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 65px auto;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.hero h1 {
+    font-size: clamp(28px, 6vw, 42px);
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+.converter {
+    background: #142137;
+    border: 1px solid #293c56;
+    border-radius: 18px;
+    padding: 25px;
+}
+
+.upload-area {
+    display: block;
+    text-align: center;
+    padding: 35px 15px;
+    border: 2px dashed #3b82f6;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #172a46;
+}
+
+.upload-area:hover {
+    background: #1c3454;
+}
+
+.upload-icon {
+    font-size: 38px;
+    color: #60a5fa;
+    margin-bottom: 12px;
+}
+
+.upload-area h3 {
+    margin-bottom: 8px;
+}
+
+.upload-area p {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+#fileName {
+    text-align: center;
+    margin: 18px 0;
+    color: #93c5fd;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.format-selection {
+    display: flex;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.format-selection div {
+    flex: 1;
+    min-width: 0;
+}
+
+.format-selection label {
+    display: block;
+    margin-bottom: 9px;
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #3b4c65;
+    border-radius: 9px;
+    background: #0b1120;
+    color: white;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#status {
+    text-align: center;
+    color: #94a3b8;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+#downloadLink {
+    display: block;
+    margin-top: 18px;
+    padding: 13px;
+    border-radius: 9px;
+    text-align: center;
+    text-decoration: none;
+    background: #166534;
+    color: white;
+}
+
+@media (max-width: 480px) {
+    .container {
+        margin: 35px auto;
+    }
+
+    .converter {
+        padding: 18px;
+    }
+
+    .format-selection {
+        gap: 10px;
+    }
+}
+
